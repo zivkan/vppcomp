@@ -1,0 +1,24 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/ExcessOnlyVpp/ExcessOnlyVpp.csproj" />
+    <Project Path="samples/NightExportVpp/NightExportVpp.csproj" />
+    <Project Path="samples/NoExportVpp/NoExportVpp.csproj" />
+    <Project Path="samples/SampleRetailerProvider/SampleRetailerProvider.csproj" />
+    <Project Path="samples/ValidatorVpp/ValidatorVpp.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/AusNEMProvider/AusNEMProvider.csproj" />
+    <Project Path="src/OpenMeteoProvider/OpenMeteoProvider.csproj" />
+    <Project Path="src/SampleHomeProvider/SampleHomeProvider.csproj" />
+    <Project Path="src/VppSim/VppSim.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AusNEMProvider.Tests/AusNEMProvider.Tests.csproj" />
+    <Project Path="tests/ExcessOnlyVpp.Tests/ExcessOnlyVpp.Tests.csproj" />
+    <Project Path="tests/NightExportVpp.Tests/NightExportVpp.Tests.csproj" />
+    <Project Path="tests/OpenMeteoProvider.Tests/OpenMeteoProvider.Tests.csproj" />
+    <Project Path="tests/SampleHomeProvider.Tests/SampleHomeProvider.Tests.csproj" />
+    <Project Path="tests/SampleRetailerProvider.Tests/SampleRetailerProvider.Tests.csproj" />
+    <Project Path="tests/VppSim.Tests/VppSim.Tests.csproj" />
+  </Folder>
+</Solution>

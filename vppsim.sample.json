@@ -1,0 +1,45 @@
+{
+  "vpp": {
+    "path": "samples/ExcessOnlyVpp/bin/Debug/net10.0/ExcessOnlyVpp.exe"
+  },
+  "pricing": {
+    "path": "src/AusNEMProvider/bin/Debug/net10.0/AusNEMProvider.exe"
+  },
+  "weather": {
+    "path": "src/OpenMeteoProvider/bin/Debug/net10.0/OpenMeteoProvider.exe",
+    "args": "--latitude -34.93 --longitude 138.60"
+  },
+  "home": {
+    "path": "src/SampleHomeProvider/bin/Debug/net10.0/SampleHomeProvider.exe",
+    "args": "--latitude -34.93 --longitude 138.60"
+  },
+  "battery": {
+    "capacityKwh": 13.5,
+    "maxChargeRateKw": 5.0,
+    "maxDischargeRateKw": 5.0,
+    "efficiency": 0.90,
+    "initialChargePercent": 50.0,
+    "minStateOfChargePercent": 5.0
+  },
+  "solar": {
+    "capacityKw": 6.6
+  },
+  "inverter": {
+    "capacityKw": 5.0
+  },
+  "reserveLimit": {
+    "type": "percent",
+    "value": 20
+  },
+  "location": {
+    "region": "SA1",
+    "latitude": -34.93,
+    "longitude": 138.60,
+    "timeZoneId": "Australia/Adelaide"
+  },
+  "simulation": {
+    "year": 2025,
+    "intervalMinutes": 5,
+    "trainingMonths": 1
+  }
+}
